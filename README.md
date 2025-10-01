@@ -83,7 +83,7 @@ npm start
 ### Producción (`dependencies`)
 
 | **Paquete**    | **Propósito**                                             |
-| -------------- | --------------------------------------------------------- |
+| :------------- | :-------------------------------------------------------- |
 | `express`      | Framework web para la gestión de rutas.                   |
 | `jsonwebtoken` | Creación y verificación de tokens de autenticación (JWT). |
 | `bcryptjs`     | Librería para hashing seguro de contraseñas.              |
@@ -93,7 +93,7 @@ npm start
 ### Desarrollo (`devDependencies`)
 
 | **Paquete**   | **Propósito**                                                                    |
-| ------------- | -------------------------------------------------------------------------------- |
+| :------------ | :------------------------------------------------------------------------------- |
 | `typescript`  | El compilador principal de TypeScript.                                           |
 | `ts-node-dev` | Ejecuta y reinicia el servidor en modo desarrollo.                               |
 | `rimraf`      | Herramienta para limpiar y eliminar directorios (usada en el script `build`).    |
